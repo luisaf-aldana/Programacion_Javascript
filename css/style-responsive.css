@@ -1,0 +1,24 @@
+/* Responsive - Tablets */
+@media (max-width: 900px) {
+  .hero-content { flex-direction: column-reverse; text-align: center; }
+  .hero-btns { justify-content: center; }
+  .hero-img img { max-width: 280px; }
+  .hero-name { font-size: 2.4rem; }
+  .projects-grid { grid-template-columns: repeat(2, 1fr); }
+  .about-grid { grid-template-columns: 1fr; }
+  .about-img { text-align: center; }
+  .about-img img { max-width: 300px; }
+  .contact-grid { grid-template-columns: 1fr; }
+  .project-detail { grid-template-columns: 1fr; }
+}
+
+/* Responsive - Móvil */
+@media (max-width: 600px) {
+  .nav-links { gap: 1rem; font-size: 0.85rem; }
+  .hero-name { font-size: 2rem; }
+  .projects-grid { grid-template-columns: 1fr; }
+  .skills-icons { gap: 20px; }
+  .skill-icon img { width: 45px; height: 45px; }
+  .footer-content { flex-direction: column; text-align: center; }
+  .title { font-size: 1.6rem; }
+}
